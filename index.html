@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon" />
+    <title>Motivation</title>
+    <style>
+      html,
+      body,
+      #app {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        display: flex;
+      }
+      #app > * {
+        min-height: 100%;
+        width: 100%;
+      }
+      /* dark mode set before JS loads to avoid white flash on page load */
+      @media (prefers-color-scheme: dark) {
+        html {
+          background-color: #181a1b;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script src="/src/main.tsx" type="module"></script>
+  </body>
+</html>
