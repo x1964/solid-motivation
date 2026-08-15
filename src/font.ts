@@ -1,5 +1,6 @@
-import "./fonts.css";
+import "@fontsource/space-grotesk";
+import "@fontsource/space-mono";
 
-const FONT_FAMILY = "'Clash Display', Avenir, sans-serif";
 
+const FONT_FAMILY = "'Space Grotesk', Sen, sans-serif";
 export default FONT_FAMILY;

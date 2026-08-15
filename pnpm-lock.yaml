@@ -11,6 +11,12 @@ importers:
       '@fontsource/sen':
         specifier: ^5.2.5
         version: 5.2.5
+      '@fontsource/space-grotesk':
+        specifier: ^5.3.0
+        version: 5.3.0
+      '@fontsource/space-mono':
+        specifier: ^5.3.0
+        version: 5.3.0
       bowser:
         specifier: ^2.11.0
         version: 2.11.0
@@ -433,6 +439,12 @@ packages:
 
   '@fontsource/sen@5.2.5':
     resolution: {integrity: sha512-M8kOJq34A6mxriWD41ZvuE9dj/uS8ETQXhmQtbo7BXaRmRlGR5NUvFseOez8GQHiL5opJqdfIbPvKPoYiyrE+w==}
+
+  '@fontsource/space-grotesk@5.3.0':
+    resolution: {integrity: sha512-ksnGizDPXIDuvqcTYTSrmZ+evx9sDlS8rp7+42BQ7wU+spt3twEoXfbJz672C+5CLg6VeUQwRy5RXshWb67LcQ==}
+
+  '@fontsource/space-mono@5.3.0':
+    resolution: {integrity: sha512-FrpBMOVWn3PRdRHlrZWC55X3kZG/2BTH7SM5ZyS/bky3iKya2BturI5lk+t0RoDQL2JyHzURsVq/EisCsxpI5A==}
 
   '@humanwhocodes/config-array@0.13.0':
     resolution: {integrity: sha512-DZLEEqFWQFiyK6h5YIeynKx7JlvCYWL0cImfSRXZ9l4Sg2efkFGTuFf6vzXjK1cq6IYkU+Eg/JizXw+TD2vRNw==}
@@ -3144,6 +3156,10 @@ snapshots:
   '@eslint/js@8.57.1': {}
 
   '@fontsource/sen@5.2.5': {}
+
+  '@fontsource/space-grotesk@5.3.0': {}
+
+  '@fontsource/space-mono@5.3.0': {}
 
   '@humanwhocodes/config-array@0.13.0':
     dependencies:

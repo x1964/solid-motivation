@@ -1,7 +1,31 @@
-/**
- * Clash Display is distributed for free via Fontshare (Indian Type Foundry).
- * There is no npm/@fontsource package for it, so it's loaded via Fontshare's
- * hosted CSS — same approach used for Google Fonts CDN imports.
- * https://www.fontshare.com/fonts/clash-display
- */
-@import url("https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  --font-display: "Archivo Black", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-size: 0.9em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
